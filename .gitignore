@@ -1,0 +1,23 @@
+# Carpetas de compilación y distribución
+/build/
+/dist/
+/target/
+/bin/
+/out/
+
+# Configuración privada de NetBeans
+**/nbproject/private/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+.nb-gradle/
+
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos temporales y del sistema operativo
+*.log
+.DS_Store
+Thumbs.db
